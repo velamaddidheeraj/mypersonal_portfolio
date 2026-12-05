@@ -1,0 +1,40 @@
+
+/* 1. Body */
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    margin: 0;
+}
+
+/* 2. Header */
+header {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* 3. Sections */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+/* 4. Headings */
+h2 {
+    color: blue;
+}
+
+/* 5. Lists */
+ul {
+    list-style: square;
+}
+
+/* 6. Footer */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
